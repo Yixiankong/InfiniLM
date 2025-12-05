@@ -8,6 +8,13 @@ from .deepseek_v3 import (
     DeepSeekV3WeightLoaderCStruct,
     DeepSeekV3CacheCStruct,
 )
+from .qwen3_moe import (
+    Qwen3MoEModel,
+    Qwen3MoEMetaCStruct,
+    Qwen3MoEWeightsCStruct,
+    Qwen3MoEWeightLoaderCStruct,
+    Qwen3MoECacheCStruct,
+)
 
 __all__ = [
     "DataType",
@@ -23,5 +30,10 @@ __all__ = [
     "DeepSeekV3MetaCStruct",
     "DeepSeekV3WeightsCStruct",
     "DeepSeekV3WeightLoaderCStruct",
+    "Qwen3MoEModel",
+    "Qwen3MoEMetaCStruct",
+    "Qwen3MoEWeightsCStruct",
+    "Qwen3MoEWeightLoaderCStruct",
+    "Qwen3MoECacheCStruct",
     "ModelRegister",
 ]
